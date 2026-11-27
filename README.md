@@ -4,6 +4,8 @@
 
 **[Pobierz / Download – najnowsze wydanie / latest release](https://github.com/krstgp/s8-race-nadarzyn/releases/latest)**
 
+Też na / Also on Overtake: [S8 Race Nadarzyn](https://www.overtake.gg/downloads/s8-race-nadarzyn.89263/)
+
 Halowy tor gokartowy S8 Race w Nadarzynie pod Warszawą, razem z gokartem Sodi RSX2. Za darmo.
 Indoor karting track S8 Race in Nadarzyn near Warsaw, with a Sodi RSX2 kart. Free.
 
